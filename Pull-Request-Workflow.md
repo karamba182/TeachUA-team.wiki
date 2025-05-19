@@ -7,12 +7,12 @@ This instruction describes how to work with pull requests in the team.
 
 format :
 
-` dev/<issue_name>-<your_name>
+` develop/<issue_name>-<your_name>
 `
 
 for example 
-- `dev/docer-anna`
-- `dev/optimize-image-olena`
+- `develop/docer-anna`
+- `develop/optimize-image-olena`
 
 
 ## Creating PR
